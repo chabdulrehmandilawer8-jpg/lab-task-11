@@ -1,0 +1,27 @@
+X: (569, 30)  y: (569,)
+Train: (455, 30)  Test: (114, 30)
+
+Training accuracy: 0.9868
+
+TEST SET RESULTS (positive class = malignant)
+Accuracy : 0.9649
+Precision: 0.975
+Recall   : 0.9286
+F1-score : 0.9512
+
+Confusion matrix (rows = actual, columns = predicted):
+[[71  1]
+ [ 3 39]]
+              precision    recall  f1-score   support
+
+      benign     0.9595    0.9861    0.9726        72
+   malignant     0.9750    0.9286    0.9512        42
+
+    accuracy                         0.9649       114
+   macro avg     0.9672    0.9573    0.9619       114
+weighted avg     0.9652    0.9649    0.9647       114
+
+Reloaded model gives same predictions: True
+Sample predictions: [0, 1, 0, 1, 1]
+Actual values     : [0, 1, 0, 1, 0]
+scikit-learn 1.9.1 | joblib 1.6.0
